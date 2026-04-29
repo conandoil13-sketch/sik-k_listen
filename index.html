@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>식케이 파급효과 피하기</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <div class="hud">
+          <div>
+            <p class="label">Sik-K Survival</p>
+            <h1>파급효과 피하기</h1>
+          </div>
+          <div class="scoreboard">
+            <div class="score-card">
+              <span>점수</span>
+              <strong id="score">0</strong>
+            </div>
+            <div class="score-card">
+              <span>최고점수</span>
+              <strong id="best-score">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-shell">
+          <canvas id="game" width="420" height="720" aria-label="게임 화면"></canvas>
+
+          <div class="overlay" id="overlay">
+            <div class="overlay-card">
+              <p id="overlay-kicker">게임 시작</p>
+              <h2 id="overlay-title">식케이 얼굴로 파급효과를 피해보세요</h2>
+              <p id="overlay-text">
+                kc3, kflip을 받으면 점수가 오르고, 파급효과에 맞으면 바로 게임오버입니다.
+                컴퓨터는 방향키, 모바일은 아래 버튼으로 움직여요.
+              </p>
+              <button id="start-button" type="button">시작하기</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="move-button" id="left-button" type="button" aria-label="왼쪽으로 이동">
+            ◀
+          </button>
+          <button class="move-button" id="right-button" type="button" aria-label="오른쪽으로 이동">
+            ▶
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
